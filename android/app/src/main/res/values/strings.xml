@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Highlight Remover</string>
+    <string name="status_initial">Инициализация...</string>
+    <string name="toggle_removal_on">Удаление засветов: вкл</string>
+    <string name="toggle_removal_off">Удаление засветов: выкл</string>
+    <string name="toggle_region_on">Контур области: вкл</string>
+    <string name="toggle_region_off">Контур области: выкл</string>
+</resources>

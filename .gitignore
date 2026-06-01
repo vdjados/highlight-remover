@@ -1,0 +1,19 @@
+# iOS
+ios/Pods/
+ios/build/
+ios/DerivedData/
+ios/*.xcworkspace
+ios/Podfile.lock
+ios/.DS_Store
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# Models (large — скачиваются скриптом)
+# Раскомментируйте, если не хотите хранить в git:
+# **/face_landmarker.task

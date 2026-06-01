@@ -1,0 +1,660 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		465497C26CECD469436893A6 /* libPods-highlight-removerTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = E486D4C72A1A1CA0E6C293B8 /* libPods-highlight-removerTests.a */; };
+		A6E81A85A699759DDAA72DD4 /* Pods_highlight_remover.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E4AE789040FB2DD06A2151FF /* Pods_highlight_remover.framework */; };
+		F57E6C787BA0A73BC42C6071 /* libPods-highlight-removerUITests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 0C3062F20F997C76FCA55D6E /* libPods-highlight-removerUITests.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F4D2D1932FBF17AC0065D4A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4D2D17D2FBF17AA0065D4A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4D2D1842FBF17AA0065D4A2;
+			remoteInfo = "highlight-remover";
+		};
+		F4D2D19D2FBF17AC0065D4A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4D2D17D2FBF17AA0065D4A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4D2D1842FBF17AA0065D4A2;
+			remoteInfo = "highlight-remover";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0C3062F20F997C76FCA55D6E /* libPods-highlight-removerUITests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-highlight-removerUITests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		240F243A0BA546D418FC09EB /* Pods-highlight-remover.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-highlight-remover.release.xcconfig"; path = "Target Support Files/Pods-highlight-remover/Pods-highlight-remover.release.xcconfig"; sourceTree = "<group>"; };
+		3F4AFE6ECA9F814CD2E5A973 /* Pods-highlight-removerTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-highlight-removerTests.debug.xcconfig"; path = "Target Support Files/Pods-highlight-removerTests/Pods-highlight-removerTests.debug.xcconfig"; sourceTree = "<group>"; };
+		5760FB6A7CB98961019E2238 /* Pods-highlight-remover.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-highlight-remover.debug.xcconfig"; path = "Target Support Files/Pods-highlight-remover/Pods-highlight-remover.debug.xcconfig"; sourceTree = "<group>"; };
+		8A7C70152AB6451E3D31B736 /* Pods-highlight-removerTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-highlight-removerTests.release.xcconfig"; path = "Target Support Files/Pods-highlight-removerTests/Pods-highlight-removerTests.release.xcconfig"; sourceTree = "<group>"; };
+		DA2B52CAB0EB218804C90A2F /* Pods-highlight-removerUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-highlight-removerUITests.release.xcconfig"; path = "Target Support Files/Pods-highlight-removerUITests/Pods-highlight-removerUITests.release.xcconfig"; sourceTree = "<group>"; };
+		E486D4C72A1A1CA0E6C293B8 /* libPods-highlight-removerTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-highlight-removerTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4AE789040FB2DD06A2151FF /* Pods_highlight_remover.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_highlight_remover.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F31A3691F35E19B2684FF28B /* Pods-highlight-removerUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-highlight-removerUITests.debug.xcconfig"; path = "Target Support Files/Pods-highlight-removerUITests/Pods-highlight-removerUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		F4D2D1852FBF17AA0065D4A2 /* highlight-remover.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "highlight-remover.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4D2D1922FBF17AC0065D4A2 /* highlight-removerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "highlight-removerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4D2D19C2FBF17AC0065D4A2 /* highlight-removerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "highlight-removerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F4D2D1872FBF17AA0065D4A2 /* highlight-remover */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "highlight-remover";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F4D2D1822FBF17AA0065D4A2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6E81A85A699759DDAA72DD4 /* Pods_highlight_remover.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D2D18F2FBF17AC0065D4A2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				465497C26CECD469436893A6 /* libPods-highlight-removerTests.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D2D1992FBF17AC0065D4A2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F57E6C787BA0A73BC42C6071 /* libPods-highlight-removerUITests.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A30F4BC59E9004814A7EABF /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5760FB6A7CB98961019E2238 /* Pods-highlight-remover.debug.xcconfig */,
+				240F243A0BA546D418FC09EB /* Pods-highlight-remover.release.xcconfig */,
+				3F4AFE6ECA9F814CD2E5A973 /* Pods-highlight-removerTests.debug.xcconfig */,
+				8A7C70152AB6451E3D31B736 /* Pods-highlight-removerTests.release.xcconfig */,
+				F31A3691F35E19B2684FF28B /* Pods-highlight-removerUITests.debug.xcconfig */,
+				DA2B52CAB0EB218804C90A2F /* Pods-highlight-removerUITests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		8AC9B9D9A536717453376EA5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4AE789040FB2DD06A2151FF /* Pods_highlight_remover.framework */,
+				E486D4C72A1A1CA0E6C293B8 /* libPods-highlight-removerTests.a */,
+				0C3062F20F997C76FCA55D6E /* libPods-highlight-removerUITests.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F4D2D17C2FBF17AA0065D4A2 = {
+			isa = PBXGroup;
+			children = (
+				F4D2D1872FBF17AA0065D4A2 /* highlight-remover */,
+				F4D2D1862FBF17AA0065D4A2 /* Products */,
+				1A30F4BC59E9004814A7EABF /* Pods */,
+				8AC9B9D9A536717453376EA5 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		F4D2D1862FBF17AA0065D4A2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F4D2D1852FBF17AA0065D4A2 /* highlight-remover.app */,
+				F4D2D1922FBF17AC0065D4A2 /* highlight-removerTests.xctest */,
+				F4D2D19C2FBF17AC0065D4A2 /* highlight-removerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F4D2D1842FBF17AA0065D4A2 /* highlight-remover */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4D2D1A62FBF17AC0065D4A2 /* Build configuration list for PBXNativeTarget "highlight-remover" */;
+			buildPhases = (
+				157DB488A235DF2B16E31E84 /* [CP] Check Pods Manifest.lock */,
+				F4D2D1812FBF17AA0065D4A2 /* Sources */,
+				F4D2D1822FBF17AA0065D4A2 /* Frameworks */,
+				F4D2D1832FBF17AA0065D4A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F4D2D1872FBF17AA0065D4A2 /* highlight-remover */,
+			);
+			name = "highlight-remover";
+			productName = "highlight-remover";
+			productReference = F4D2D1852FBF17AA0065D4A2 /* highlight-remover.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F4D2D1912FBF17AC0065D4A2 /* highlight-removerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4D2D1A92FBF17AC0065D4A2 /* Build configuration list for PBXNativeTarget "highlight-removerTests" */;
+			buildPhases = (
+				A0BFAB503F8D890769AFB4D6 /* [CP] Check Pods Manifest.lock */,
+				F4D2D18E2FBF17AC0065D4A2 /* Sources */,
+				F4D2D18F2FBF17AC0065D4A2 /* Frameworks */,
+				F4D2D1902FBF17AC0065D4A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F4D2D1942FBF17AC0065D4A2 /* PBXTargetDependency */,
+			);
+			name = "highlight-removerTests";
+			productName = "highlight-removerTests";
+			productReference = F4D2D1922FBF17AC0065D4A2 /* highlight-removerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F4D2D19B2FBF17AC0065D4A2 /* highlight-removerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4D2D1AC2FBF17AC0065D4A2 /* Build configuration list for PBXNativeTarget "highlight-removerUITests" */;
+			buildPhases = (
+				45CFF94C2D3CD60126BC76DB /* [CP] Check Pods Manifest.lock */,
+				F4D2D1982FBF17AC0065D4A2 /* Sources */,
+				F4D2D1992FBF17AC0065D4A2 /* Frameworks */,
+				F4D2D19A2FBF17AC0065D4A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F4D2D19E2FBF17AC0065D4A2 /* PBXTargetDependency */,
+			);
+			name = "highlight-removerUITests";
+			productName = "highlight-removerUITests";
+			productReference = F4D2D19C2FBF17AC0065D4A2 /* highlight-removerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F4D2D17D2FBF17AA0065D4A2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					F4D2D1842FBF17AA0065D4A2 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					F4D2D1912FBF17AC0065D4A2 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F4D2D1842FBF17AA0065D4A2;
+					};
+					F4D2D19B2FBF17AC0065D4A2 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F4D2D1842FBF17AA0065D4A2;
+					};
+				};
+			};
+			buildConfigurationList = F4D2D1802FBF17AA0065D4A2 /* Build configuration list for PBXProject "highlight-remover" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F4D2D17C2FBF17AA0065D4A2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F4D2D1862FBF17AA0065D4A2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F4D2D1842FBF17AA0065D4A2 /* highlight-remover */,
+				F4D2D1912FBF17AC0065D4A2 /* highlight-removerTests */,
+				F4D2D19B2FBF17AC0065D4A2 /* highlight-removerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4D2D1832FBF17AA0065D4A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D2D1902FBF17AC0065D4A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D2D19A2FBF17AC0065D4A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		157DB488A235DF2B16E31E84 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-highlight-remover-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		45CFF94C2D3CD60126BC76DB /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-highlight-removerUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A0BFAB503F8D890769AFB4D6 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-highlight-removerTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F4D2D1812FBF17AA0065D4A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D2D18E2FBF17AC0065D4A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4D2D1982FBF17AC0065D4A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F4D2D1942FBF17AC0065D4A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4D2D1842FBF17AA0065D4A2 /* highlight-remover */;
+			targetProxy = F4D2D1932FBF17AC0065D4A2 /* PBXContainerItemProxy */;
+		};
+		F4D2D19E2FBF17AC0065D4A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4D2D1842FBF17AA0065D4A2 /* highlight-remover */;
+			targetProxy = F4D2D19D2FBF17AC0065D4A2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F4D2D1A42FBF17AC0065D4A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F4D2D1A52FBF17AC0065D4A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F4D2D1A72FBF17AC0065D4A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5760FB6A7CB98961019E2238 /* Pods-highlight-remover.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Камера нужна для обнаружения и удаления засветов на голове в реальном времени (MediaPipe).";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "BM.MM-highlight-remover";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F4D2D1A82FBF17AC0065D4A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 240F243A0BA546D418FC09EB /* Pods-highlight-remover.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Камера нужна для обнаружения и удаления засветов на голове в реальном времени (MediaPipe).";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "BM.MM-highlight-remover";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F4D2D1AA2FBF17AC0065D4A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3F4AFE6ECA9F814CD2E5A973 /* Pods-highlight-removerTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "BM.MM-highlight-remover";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/highlight-remover.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/highlight-remover";
+			};
+			name = Debug;
+		};
+		F4D2D1AB2FBF17AC0065D4A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8A7C70152AB6451E3D31B736 /* Pods-highlight-removerTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "BM.MM-highlight-remover";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/highlight-remover.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/highlight-remover";
+			};
+			name = Release;
+		};
+		F4D2D1AD2FBF17AC0065D4A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F31A3691F35E19B2684FF28B /* Pods-highlight-removerUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "BM.MM-highlight-remover";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "highlight-remover";
+			};
+			name = Debug;
+		};
+		F4D2D1AE2FBF17AC0065D4A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DA2B52CAB0EB218804C90A2F /* Pods-highlight-removerUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "BM.MM-highlight-remover";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "highlight-remover";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F4D2D1802FBF17AA0065D4A2 /* Build configuration list for PBXProject "highlight-remover" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4D2D1A42FBF17AC0065D4A2 /* Debug */,
+				F4D2D1A52FBF17AC0065D4A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4D2D1A62FBF17AC0065D4A2 /* Build configuration list for PBXNativeTarget "highlight-remover" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4D2D1A72FBF17AC0065D4A2 /* Debug */,
+				F4D2D1A82FBF17AC0065D4A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4D2D1A92FBF17AC0065D4A2 /* Build configuration list for PBXNativeTarget "highlight-removerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4D2D1AA2FBF17AC0065D4A2 /* Debug */,
+				F4D2D1AB2FBF17AC0065D4A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4D2D1AC2FBF17AC0065D4A2 /* Build configuration list for PBXNativeTarget "highlight-removerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4D2D1AD2FBF17AC0065D4A2 /* Debug */,
+				F4D2D1AE2FBF17AC0065D4A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F4D2D17D2FBF17AA0065D4A2 /* Project object */;
+}

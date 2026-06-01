@@ -1,0 +1,14 @@
+platform :ios, '15.0'
+
+target 'highlight-remover' do
+  use_frameworks!
+  pod 'MediaPipeTasksVision', '0.10.14'
+end
+
+target 'highlight-removerTests' do
+  inherit! :search_paths
+end
+
+target 'highlight-removerUITests' do
+  inherit! :search_paths
+end
